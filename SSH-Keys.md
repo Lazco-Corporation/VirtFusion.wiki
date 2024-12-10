@@ -1,21 +1,6 @@
 > [!IMPORTANT]
 > Before making API calls, client must be [initialized](https://github.com/Lazco-Studio/VirtFusion/wiki/Initialization).
 
-
-## Retrieve a users SSH keys
-```ts
-const userId = 1;  // Replace with your user ID
-
-const retrieveSshKeysByUser = await virtfusion.sshKeys.retrieveUser(userId);
-```
-
-## Delete
-```ts
-const sshKeyId = 1;  // Replace with your SSH key ID
-
-const deleteSshKey = await virtfusion.sshKeys.delete(sshKeyId);
-```
-
 ## Add
 ```ts
 const userId = 1;  // Replace with your user ID
@@ -27,4 +12,18 @@ const addSshKey = await virtfusion.sshKeys.add({
   name,
   publicKey,
 });
+```
+
+## Delete
+```ts
+const sshKeyId = 1;  // Replace with your SSH key ID
+
+const deleteSshKey = await virtfusion.sshKeys.delete(sshKeyId);
+```
+
+## Retrieve a users SSH keys
+```ts
+const userId = 1;  // Replace with your user ID
+
+const retrieveSshKeysByUser = await virtfusion.sshKeys.retrieveUser(userId);
 ```
