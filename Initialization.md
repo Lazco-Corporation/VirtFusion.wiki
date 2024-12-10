@@ -4,9 +4,12 @@ import { VirtFusionV1 } from "virtfusion";
 
 const virtfusion = new VirtFusionV1();
 
+const VIRTFUSION_API_HOST = "vf.example.com"; // Hostname of the VirtFusion API server
+const VIRTFUSION_API_KEY = "****" // Your API key
+
 virtfusion.init({
-  host: process.env.VIRTFUSION_API_HOST, // API base URL
-  token: process.env.VIRTFUSION_API_KEY, // API token
-  useHttps: true, // Set to false for HTTP
+  host: VIRTFUSION_API_HOST,
+  token: VIRTFUSION_API_KEY,
+  useHttps: true,
 });
 ```
