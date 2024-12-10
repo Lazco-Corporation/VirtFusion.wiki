@@ -1,4 +1,6 @@
-Before making API calls, client must be [initialized](https://github.com/Lazco-Studio/VirtFusion/wiki/Initialization).
+> [!IMPORTANT]
+> Before making API calls, client must be [initialized](https://github.com/Lazco-Studio/VirtFusion/wiki/Initialization).
+
 
 ## Retrieve a users SSH keys
 ```ts
