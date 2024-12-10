@@ -1,3 +1,5 @@
+Before making API calls, client must be [initialized](https://github.com/Lazco-Studio/VirtFusion/wiki/Initialization).
+
 ## Retrieve a users SSH keys
 ```ts
 const userId = 1;  // Replace with your user ID
