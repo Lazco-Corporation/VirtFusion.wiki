@@ -28,7 +28,7 @@ The project is under active development, with features being implemented increme
 ### Queue
 - [ ] Retrieve a queue item
 
-### SSH Keys
+### [SSH Keys](https://github.com/Lazco-Studio/VirtFusion/wiki/SSH-Keys)
 - [x] Add
 - [x] Delete
 - [x] Retrieve a users SSH keys
@@ -55,7 +55,7 @@ The project is under active development, with features being implemented increme
 - [ ] Unsuspend resource pack servers
 - [ ] Usage by user extRelationId
 
-### Servers
+### [Servers](https://github.com/Lazco-Studio/VirtFusion/wiki/Servers)
 - [ ] Add a IPv4 or IPv6 address to the server interface whitelist
 - [ ] Add a quantity of IPv4
 - [ ] Add IPv4
