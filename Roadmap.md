@@ -7,7 +7,7 @@ The project is under active development, with features being implemented increme
 - [ ] Retrieve a DNS service
 
 ### General
-- [ ] Test Connection
+- [x] Test Connection
 
 ### Hypervisors
 - [ ] Retrieve a hypervisor
