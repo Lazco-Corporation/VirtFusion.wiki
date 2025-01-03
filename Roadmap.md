@@ -6,7 +6,7 @@ The project is under active development, with features being implemented increme
 ### DNS
 - [ ] Retrieve a DNS service
 
-### General
+### [General](https://github.com/Lazco-Studio/VirtFusion/wiki/General)
 - [x] Test Connection
 
 ### Hypervisors
