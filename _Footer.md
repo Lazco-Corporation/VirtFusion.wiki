@@ -1,0 +1,2 @@
+> [!NOTE]
+> The project is under active development, with features being implemented incrementally. For detailed features support list, please refer to the [Roadmap Page](https://github.com/Lazco-Studio/VirtFusion/wiki/Roadmap).
