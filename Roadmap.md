@@ -23,7 +23,7 @@ The project is under active development, with features being implemented increme
 
 ### Packages
 - [ ] Retrieve a server package by id
-- [ ] Retrieve server packages
+- [x] Retrieve server packages
 
 ### Queue
 - [ ] Retrieve a queue item
