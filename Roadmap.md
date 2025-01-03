@@ -21,7 +21,7 @@ The project is under active development, with features being implemented increme
 - [ ] Retrieve a ISO
 - [ ] Retrieve grouped OS templates available for a server package
 
-### Packages
+### [Packages](https://github.com/Lazco-Studio/VirtFusion/wiki/Packages)
 - [ ] Retrieve a server package by id
 - [x] Retrieve server packages
 
